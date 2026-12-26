@@ -75,7 +75,7 @@ alarms can be delayed by the system, so DND may stay on after a class ends.
 Routune has no online service and no built-in AI. The import works with any AI
 chat app you already use:
 
-1. Open **Routines -> Import** (or **Add Routine -> Import from text**).
+1. Open **Add Routine** (from Home or the Routines tab), then tap **Import Using AI**.
 2. Copy the built-in prompt.
 3. Paste the prompt and a photo or text of your timetable into your AI chat app.
 4. If the timetable has more than one section (for example A/B), the prompt asks
