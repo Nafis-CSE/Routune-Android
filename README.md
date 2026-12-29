@@ -4,7 +4,7 @@
 
 **Your Schedule. Your Sound. Automatically.**
 
-An Android routine scheduler with automatic audio control (DND) based on your class schedule.
+An Android routine scheduler with automatic audio control based on your class schedule.
 
 [![Latest release](https://img.shields.io/github/v/release/Nafis-CSE/Routune-Android?style=flat-square&label=release)](https://github.com/Nafis-CSE/Routune-Android/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Nafis-CSE/Routune-Android/total?style=flat-square)](https://github.com/Nafis-CSE/Routune-Android/releases)
@@ -28,9 +28,8 @@ An Android routine scheduler with automatic audio control (DND) based on your cl
 ## Features
 
 - **Weekly routine management** - create, edit and review routines for every day of the week.
-- **Drag-and-drop routine editor** - arrange class periods by dragging them.
 - **Subject and teacher management** - keep subjects and teachers in one place and reuse them in routines.
-- **Automatic audio control (DND)** - Routune turns Do Not Disturb on when a class starts and turns it off when the class ends.
+- **Automatic audio control** - when a class starts, Routune mutes ring, notification, alarm, media and system sound. When the class ends, it restores your previous sound mode and volumes.
 - **Class dashboard notifications** - get a notification before and during a class.
 - **Weekly timetable** - view all classes in one list or filter by day.
 - **Today's Classes** - see only today's classes at a glance.
@@ -62,13 +61,12 @@ Routune works best after a short setup:
 
 | Step | Where | Why |
 |---|---|---|
-| Allow notifications | More -> DND Automation -> Notifications | Class dashboard notifications |
-| Allow **Do Not Disturb access** | More -> DND Automation -> Open DND access settings | Routune can change the DND filter |
-| Allow **Alarms & reminders** (exact alarms) | More -> DND Automation -> Open exact alarm settings | DND starts and ends on time |
+| Allow notifications | More -> Audio Automation -> Notifications | Class dashboard notifications |
+| Allow **Alarms & reminders** (exact alarms) | More -> Audio Automation -> Open exact alarm settings | Audio mutes and restores on time |
 | Choose a theme | More -> Theme & Display | Light, Dark or follow system |
 
 If exact alarms are not allowed, you can enable **Use inexact alarms**. Inexact
-alarms can be delayed by the system, so DND may stay on after a class ends.
+alarms can be delayed by the system, so audio may stay muted after a class ends.
 
 ## How to import a routine from text
 
@@ -94,7 +92,7 @@ chat app you already use:
 - The UI is in English only.
 - The text import does not call an AI service from the app. You need a separate AI chat app to convert a timetable image or PDF into text.
 - A timetable with several sections (A/B, A1/B1, ...) is imported one section at a time. Routune does not merge sections.
-- DND automation needs Notification Policy Access and the alarm permission. Some phone makers block apps from turning DND on or off in the background; check your battery settings if DND does not change.
+- Audio automation needs the alarm permission and works best with exact alarms. Some phone makers block apps from changing sound settings in the background; check your battery settings if audio does not change.
 - There is no cloud sync or backup. Data stays on the device only.
 - This is the first public release (`0.1.0`). Expect changes in later versions.
 
