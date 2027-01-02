@@ -55,6 +55,12 @@ Each release includes a `.sha256` file. To check the APK:
 sha256sum -c Routune-v0.1.0.apk.sha256
 ```
 
+Expected SHA-256 for `Routune-v0.1.0.apk`:
+
+```text
+d62422f508c57517a6e6c18b737881463e720fd0b067a6ab5c0e686e7502067c
+```
+
 ## Setup
 
 Routune works best after a short setup:
