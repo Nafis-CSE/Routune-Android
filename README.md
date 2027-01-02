@@ -29,7 +29,7 @@ An Android routine scheduler with automatic audio control based on your class sc
 
 - **Weekly routine management** - create, edit and review routines for every day of the week.
 - **Subject and teacher management** - keep subjects and teachers in one place and reuse them in routines.
-- **Automatic audio control** - when a class starts, Routune mutes ring, notification, alarm, media and system sound. When the class ends, it restores your previous sound mode and volumes.
+- **Automatic audio control** - when a class starts, Routune mutes ring, notification, alarm and media sound. When the class ends, it restores your previous sound mode and volumes.
 - **Class dashboard notifications** - get a notification before and during a class.
 - **Weekly timetable** - view all classes in one list or filter by day.
 - **Today's Classes** - see only today's classes at a glance.
